@@ -1,0 +1,26 @@
+# --- Virtual Environment ---
+# IGNORE the entire virtual environment folder
+.venv/
+
+# --- YOLOv8 Output and Model Weights ---
+# IGNORE all training and inference results
+runs/
+# IGNORE the specific model weight files you downloaded
+*.pt
+*.onnx
+# IGNORE the dataset zips and downloaded data folders
+*.zip
+ThreeBlackMarkerDefects.v6i.yolov8/
+
+# --- Camera/Data Output ---
+# IGNORE the folder created by the camera script
+photos/
+waferphotos/
+
+# --- Python Specifics ---
+__pycache__/
+*.pyc
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
